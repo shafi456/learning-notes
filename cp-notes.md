@@ -1,0 +1,1 @@
+Had to take a hint which is the answer is either 0, 1 or -1. dont know how i missed it. it was so silly. i guess i am just too lazy. should have taken a pen and paper for it or put more thought into the test cases or make a test case of my own. A good test case would be the prime numbers - 2, 3, 5, 7, 11.
